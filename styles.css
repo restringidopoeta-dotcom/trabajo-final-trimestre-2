@@ -1,0 +1,259 @@
+/* ===== Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #24282b;
+  background: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img { display: block; max-width: 100%; }
+
+h1, h2, h3 { font-size: 18px; font-weight: bold; }
+
+.contenedor {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1199px) {
+  .contenedor { width: 90%; }
+}
+
+/* ===== Encabezado ===== */
+.encabezado {
+  height: 105px;               /* 100 px + 5 px de borde */
+  background: #24282b;
+  border-bottom: 5px solid #1293d4;
+}
+
+.encabezado .contenedor {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.logo span { color: #1293d4; }
+
+.menu {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.menu a.activo {
+  color: #1293d4;
+  font-weight: bold;
+}
+
+/* ===== Portada ===== */
+.portada {
+  height: 400px;
+  /* capa #24282b al 45 % sobre la imagen */
+  background:
+    linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)),
+    url("images/cabecera.jpg") center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.portada h1 { font-size: 55px; }
+
+.portada p {
+  font-size: 20px;
+  max-width: 760px;
+  margin-top: 16px;
+}
+
+/* ===== Boletín ===== */
+.boletin {
+  background: #24282b;
+  color: #ffffff;
+  padding: 25px 0;
+}
+
+.boletin .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boletin h2 { font-size: 22px; }
+
+.boletin form {
+  display: flex;
+  gap: 6px;
+}
+
+.boletin input {
+  width: 260px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.boton {
+  background: #e8491d;
+  color: #ffffff;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.boletin .boton {
+  height: 38px;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+/* ===== Columnas de Inicio ===== */
+.columnas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding-top: 30px;
+  padding-bottom: 45px;
+  text-align: center;
+}
+
+.columnas img {
+  width: 90px;
+  margin: 0 auto 20px;
+}
+
+.columnas p { margin-top: 18px; }
+
+/* ===== Páginas internas ===== */
+.principal {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  padding-top: 20px;
+  padding-bottom: 30px;
+}
+
+.contenido {
+  flex: 1;
+  min-width: 0;
+}
+
+.lateral {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.titulo-pagina { margin-bottom: 18px; }
+
+/* ===== Paneles oscuros ===== */
+.panel {
+  background: #35424a;
+  color: #ffffff;
+  padding: 30px 15px;
+}
+
+.panel p { margin-top: 18px; }
+
+/* ===== Nosotros ===== */
+.intro { margin-bottom: 15px; }
+
+.destacado {
+  background: #35424a;
+  color: #ffffff;
+  padding: 15px;
+}
+
+.foto {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* ===== Servicios ===== */
+.tarjeta {
+  background: #e6e6e6;
+  border: 1px solid #cccccc;
+  padding: 30px 20px;
+}
+
+.tarjeta + .tarjeta { margin-top: 6px; }
+
+.tarjeta p { margin-top: 14px; }
+
+.tarjeta .precio {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ===== Contacto ===== */
+.formulario label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.formulario input,
+.formulario textarea {
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #999999;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.formulario textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+.formulario .boton {
+  width: 100%;
+  height: 40px;
+  font-size: 15px;
+}
+
+.mapa {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* ===== Pie de página ===== */
+.pie {
+  margin-top: auto;
+  background: #1293d4;
+  color: #ffffff;
+  text-align: center;
+  font-size: 15px;
+  padding: 32px 0;
+} 
