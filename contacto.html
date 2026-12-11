@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graphel Web | Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Graphel <span>Web</span></a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="contacto.html" class="actual">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="boletin">
+    <div class="contenedor">
+      <h2>Suscríbete a nuestro boletín</h2>
+      <form action="#" method="post">
+        <input type="email" placeholder="Ingresa tu correo electrónico" aria-label="Correo electrónico">
+        <button type="submit">Suscríbete</button>
+      </form>
+    </div>
+  </section>
+
+  <main class="principal">
+    <div class="contenedor">
+      <section class="contenido">
+        <h1>Contacto</h1>
+        <form class="formulario" action="#" method="post">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre">
+
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="Ingresa tu correo electrónico">
+
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu teléfono">
+
+          <label for="asunto">Asunto</label>
+          <input type="text" id="asunto" name="asunto" placeholder="Ingresa el asunto">
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <aside class="lateral">
+        <div class="panel panel-que">
+          <h2>Qué hacemos</h2>
+          <p>Diseñamos y desarrollamos sitios web a la medida para pequeñas y medianas empresas del Quindío. Acompañamos cada proyecto desde la idea inicial hasta su publicación.</p>
+        </div>
+        <img src="images/mapaGoogle.png" alt="Mapa de ubicación">
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>Graphel Web © 2026. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
